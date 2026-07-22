@@ -8,10 +8,10 @@ website:
   navbar:
     right:
       - about.qmd
+      - icon: linkedin
+        href: https://linkedin.com/in/walassetomaz/
       - icon: github
-        href: https://github.com/
-      - icon: bluesky
-        href: https://bsky.app/
+        href: https://github.com/walassetomaz
 format:
   html:
     theme:
